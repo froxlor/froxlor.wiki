@@ -1,5 +1,3 @@
-# Install froxlor on Debian
-
 ## 1. Edit apt sources
 
 In order to install Froxlor on Debian we need to add the repositories first:
