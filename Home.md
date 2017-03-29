@@ -18,7 +18,7 @@
    - [FCGID handbook](apache2-with-fcgid)
    - [PHP-FPM handbook](apache2-with-php-fpm)
 - Nginx
-   - PHP-FPM handbook
+   - [PHP-FPM handbook](nginx-with-php-fpm)
 
 
 ## 4. Development / froxlor related
