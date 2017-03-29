@@ -1,5 +1,3 @@
-# Updating Froxlor
-
 ## 1. Backup
 
 Ensure you backup all your data in case something does not work as expected.
