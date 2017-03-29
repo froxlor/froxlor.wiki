@@ -2,7 +2,7 @@
 
 ## 1. General installation / update
 
-- Tarball (tar.gz) [installation](Install-froxlor-from-tarball)
+- Tarball (tar.gz) [installation](Install-froxlor-from-tarball) | [update](Updating-Froxlor)
 - Debian (deb)
 - Gentoo (ebuild)
 - Git source (testing only!)
