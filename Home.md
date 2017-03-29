@@ -1,11 +1,12 @@
 # Froxlor Server Management Panel
 
 ## 1. General installation / update
-
-- Tarball (tar.gz) [installation](Install-froxlor-from-tarball) | [update](Updating-Froxlor)
-- Debian (deb) [installation](Install-froxlor-on-debian)
-- Gentoo (ebuild) [installation](Install-froxlor-on-gentoo)
-- Git source (testing only!) [installation](Install-froxlor-from-git-sources)
+| Type | Install | Update |
+| ---- | ------- | ------ |
+| Tarball (tar.gz) | [installation](Install-froxlor-from-tarball) | [update](Updating-Froxlor) |
+| Debian (deb) | [installation](Install-froxlor-on-debian) | |
+| Gentoo (ebuild) | [installation](Install-froxlor-on-gentoo) | |
+| Git source (testing only!) | [installation](Install-froxlor-from-git-sources) | |
 
 ## 2. Configuration of services
 
