@@ -5,7 +5,7 @@
 - Tarball (tar.gz) [installation](Install-froxlor-from-tarball) | [update](Updating-Froxlor)
 - Debian (deb) [installation](Install-froxlor-on-debian)
 - Gentoo (ebuild) [installation](Install-froxlor-on-gentoo)
-- Git source (testing only!)
+- Git source (testing only!) [installation](Install-froxlor-from-git-sources)
 
 ## 2. Configuration of services
 
