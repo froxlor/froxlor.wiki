@@ -1,5 +1,3 @@
-# Install Froxlor from tarball
-
 ## 1. Download the tarball
 
 You can download the latest version of Froxlor from http://files.froxlor.org/releases/
