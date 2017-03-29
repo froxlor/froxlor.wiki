@@ -4,9 +4,9 @@
 | Type | Install | Update |
 | ---- | ------- | ------ |
 | Tarball (tar.gz) | [installation](Install-froxlor-from-tarball) | [update](Updating-Froxlor) |
-| Debian (deb) | [installation](Install-froxlor-on-debian) | |
-| Gentoo (ebuild) | [installation](Install-froxlor-on-gentoo) | |
-| Git source (testing only!) | [installation](Install-froxlor-from-git-sources) | |
+| Debian (deb) | [installation](Install-froxlor-on-debian) | `apt-get update && apt-get upgrade` |
+| Gentoo (ebuild) | [installation](Install-froxlor-on-gentoo) | `emerge --sync && emerge -uDN @world` |
+| Git source (testing only!) | [installation](Install-froxlor-from-git-sources) | `cd /var/www/froxlor; git pull` |
 
 ## 2. Configuration of services
 
