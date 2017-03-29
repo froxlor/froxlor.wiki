@@ -1,0 +1,25 @@
+# Froxlor Server Management Panel
+
+## 1. General installation / update
+
+- Tarball (tar.gz)
+- Debian (deb)
+- Gentoo (ebuild)
+- Git source (testing only!)
+
+## 2. Configuration of services
+
+- Overview
+
+## 3. Different PHP interfaces (optional)
+
+- Apache2
+   - FCGID handbook
+   - PHP-FPM handbook
+- Nginx
+   - PHP-FPM handbook
+
+
+## 4. Development / froxlor related
+
+* Domain bulk action documentation (import of domains)
