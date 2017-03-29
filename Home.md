@@ -15,7 +15,7 @@
 ## 3. Different PHP interfaces (optional)
 
 - Apache2
-   - FCGID handbook
+   - [FCGID handbook](apache2-with-fcgid)
    - PHP-FPM handbook
 - Nginx
    - PHP-FPM handbook
