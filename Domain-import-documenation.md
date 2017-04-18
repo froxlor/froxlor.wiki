@@ -74,4 +74,5 @@ The following problems will abort the entire import:
 | Date | Developer | Description |
 | ---- | --------- | ----------- |
 | 31.01.2015 | Michael Kaufmann (d00p) | Initial version of this document for 0.9.33 |
-| 06.03.2015 | Michael Kaufmann (d00p) | added fields for upcoming version 0.9.34, beware, order of fields has changed! |
+| 06.03.2015 | Michael Kaufmann (d00p) | added fields for version 0.9.34, beware, order of fields has changed! |
+| 18.04.2017 | Michael Kaufmann (d00p) | added fields for upcoming version 0.9.39 |
