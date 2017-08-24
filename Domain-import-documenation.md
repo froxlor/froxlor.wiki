@@ -43,6 +43,7 @@ The last part is a simple file-select-dialog. Please chose the desired CSV-file 
 | 21 | hsts_preload | boolean | Include domain in HSTS preload list, default *false* | **0.9.39** |
 | 22 | ocsp_stapling | boolean | Whether to enable OSCP-stapling for this domain, requires SSL | **0.9.39** |
 | 23 | phpenabled | boolean | Whether PHP is enabled on this domain or not | **0.9.39** |
+| 24 | http2 | boolean | Whether to enable http2 for this domain, requires SSL | **0.9.39** |
 
 ## Validation and counters
 
@@ -76,3 +77,4 @@ The following problems will abort the entire import:
 | 31.01.2015 | Michael Kaufmann (d00p) | Initial version of this document for 0.9.33 |
 | 06.03.2015 | Michael Kaufmann (d00p) | added fields for version 0.9.34, beware, order of fields has changed! |
 | 18.04.2017 | Michael Kaufmann (d00p) | added fields for upcoming version 0.9.39 |
+| 24.08.2017 | Michael Kaufmann (d00p) | added http2 field for upcoming version 0.9.39 |
