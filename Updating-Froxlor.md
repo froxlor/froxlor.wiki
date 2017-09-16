@@ -36,7 +36,7 @@ Download the latest version of Froxlor from http://files.froxlor.org/releases/
 ## 3. Move back userdata.inc.php
 
     # move back the userdata.inc.php file
-    mv /tmp/userdata.inc.php /var/www/froxlor/lib/</code></pre>
+    mv /tmp/userdata.inc.php /var/www/froxlor/lib/
 
 ## 4. Correct permissions
 
