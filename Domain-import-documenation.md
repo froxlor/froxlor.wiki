@@ -38,12 +38,12 @@ The last part is a simple file-select-dialog. Please chose the desired CSV-file 
 | 17 | registration_date | string | optional date of registration, format: *`yyyy-mm-dd`* | 0.9.33 |
 | 18 | ips | string | comma-separated list of ip-addresses (without *`:port`*) this domain is for. If there are two or more entries in _panel_ipsandports_ for this IP (different ports), we will assign *all* of them. If you don't want SSL IP/ports to be assigned to the domain, use the *`use_ssl`* switch (field no. 16). IPv6 addresses can be used too and without the need to specify brackets ([ and ]). IP's that are not set up in froxlor (IP/Port settings) are *ignored* for the domain. *If the field is left empty, the system-default IP is being used* | 0.9.33 |
 | 19 | letsencrypt | boolean | whether to enable Let's Encrypt. *Note* this only works with enabled SSL and `iswildcarddomain` = false | **0.9.39** |
-| 19 | hsts | number | HSTS max-age value, 0 removes the header | **0.9.39** |
-| 20 | hsts_sub | boolean | Include HSTS for any subdomain, default *false* | **0.9.39** |
-| 21 | hsts_preload | boolean | Include domain in HSTS preload list, default *false* | **0.9.39** |
-| 22 | ocsp_stapling | boolean | Whether to enable OSCP-stapling for this domain, requires SSL | **0.9.39** |
-| 23 | phpenabled | boolean | Whether PHP is enabled on this domain or not | **0.9.39** |
-| 24 | http2 | boolean | Whether to enable http2 for this domain, requires SSL | **0.9.39** |
+| 20 | hsts | number | HSTS max-age value, 0 removes the header | **0.9.39** |
+| 21 | hsts_sub | boolean | Include HSTS for any subdomain, default *false* | **0.9.39** |
+| 22 | hsts_preload | boolean | Include domain in HSTS preload list, default *false* | **0.9.39** |
+| 23 | ocsp_stapling | boolean | Whether to enable OSCP-stapling for this domain, requires SSL | **0.9.39** |
+| 24 | phpenabled | boolean | Whether PHP is enabled on this domain or not | **0.9.39** |
+| 25 | http2 | boolean | Whether to enable http2 for this domain, requires SSL | **0.9.39** |
 
 ## Validation and counters
 
