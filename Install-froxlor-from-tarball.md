@@ -35,7 +35,10 @@ It is very *important* that you *first adjust all settings* according to your ne
 
 To adjust settings, login as admin and click on 'Settings' in the menu on the left side.
 
-If you now chose to *use PHP via FCGID or FPM*, then you should also read our fcgid/php-fpm handbooks: `@TODO add wiki page link`
+If you now chose to *use PHP via FCGID or FPM*, then you should also read our fcgid/php-fpm handbooks: 
+* Apache2 / FCGID https://github.com/Froxlor/Froxlor/wiki/apache2-with-fcgid
+* Apache2 / PHP-FPM https://github.com/Froxlor/Froxlor/wiki/apache2-with-php-fpm
+* nginx / PHP-FPM https://github.com/Froxlor/Froxlor/wiki/nginx-with-php-fpm
 
 ## 5. Configuration of services
 
