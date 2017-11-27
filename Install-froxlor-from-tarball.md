@@ -33,10 +33,13 @@ Just follow the installation-process and froxlor will be installed in no time.
 
 It is very *important* that you *first adjust all settings* according to your needs *before configuring the services*. This is because some configuration-templates/commands change dynamically depending on the settings you chose.
 
+To adjust settings, login as admin and click on 'Settings' in the menu on the left side.
+
 If you now chose to *use PHP via FCGID or FPM*, then you should also read our fcgid/php-fpm handbooks: `@TODO add wiki page link`
 
 ## 5. Configuration of services
 
 On of the most important parts of froxlor's setup-process. Froxlor shows you all needed commands and configuration files in the panel. You just have to copy and paste. *Note:* Please keep in mind that froxlor just facilitates your work, but it cannot think for itself (yet). Please read carefully (you actually just doing that, thanks) and do things slowly.
+
 
 If you run into any problems or have difficulties understanding / setting-up / whatever - don't hesitate to contact us either via e-mail (team@froxlor.org) or the preferred way: on IRC (irc://irc.freenode.net/#froxlor) and our forums (http://forum.froxlor.org/)
