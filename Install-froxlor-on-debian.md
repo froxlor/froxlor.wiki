@@ -12,6 +12,8 @@ If you're on *Debian Wheezy*:
 If you're on *Debian Jessie*:
 `echo 'deb http://debian.froxlor.org jessie main' > /etc/apt/sources.list.d/froxlor.list`
 
+If you're on *Debian Stretch*:
+`echo 'deb http://debian.froxlor.org stretch main' > /etc/apt/sources.list.d/froxlor.list`
 
 ## 2. Approve key for Froxlor
 
