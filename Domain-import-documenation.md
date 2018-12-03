@@ -1,6 +1,10 @@
 ## Abstract
 
+*Versions: 0.9.x*
 The file structure/layout is strongly based on the structure of the table _panel_domains_. We decided to keep the import very basic, so not every option and possiblity you see in the interface for adding domains is available here.
+
+*Since: 0.10.0*
+The file structure/layout is based on the API parameters for [_Domains.add_](https://api.froxlor.org/doc/0.10.0/#v-Domains).
 
 ## Procedure/UI explanation
 
@@ -12,7 +16,14 @@ If you have headlines in your CSV file or want to specify at what position the i
 
 The last part is a simple file-select-dialog. Please chose the desired CSV-file here and press *"Save"*
 
-## File structure
+## File structure since 0.10.0
+
+* Note: The string-fields *must not* be enclosed in quotes!
+* Note: For boolean values, you should use *0* for false and *1* for true
+
+There is no given order for the fields in the file. The first line of the file *must* be the required parameters names from [_Domains.add_](https://api.froxlor.org/doc/0.10.0/#v-Domains) and of course any optional parameter you need.
+
+## File structure version 0.9.x
 
 * Note: The string-fields *must not* be enclosed in quotes!
 * Note: For boolean values, you should use *0* for false and *1* for true
@@ -78,3 +89,4 @@ The following problems will abort the entire import:
 | 06.03.2015 | Michael Kaufmann (d00p) | added fields for version 0.9.34, beware, order of fields has changed! |
 | 18.04.2017 | Michael Kaufmann (d00p) | added fields for upcoming version 0.9.39 |
 | 24.08.2017 | Michael Kaufmann (d00p) | added http2 field for upcoming version 0.9.39 |
+| 03.12.2018 | Michael Kaufmann (d00p) | updated documentation for 0.10.0 API version |
