@@ -12,7 +12,15 @@ Now you can 'clone' the Froxlor.git-repository using the following command. It w
 
     git clone https://github.com/Froxlor/Froxlor.git froxlor
 
-## 3. Proceed with installation and configuration
+## 3. Download dependencies
+
+Froxlor 0.10.x is composer based. In order to use the development version you need to install [composer](https://getcomposer.org/download/).
+
+    cd /var/www/froxlor
+    composer install --no-dev
+
+
+## 4. Proceed with installation and configuration
 
 Now follow the general installation documentation starting with *step 2*:
 *[Install froxlor from tarball](Install-froxlor-from-tarball)*
