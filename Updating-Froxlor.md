@@ -15,7 +15,7 @@ Now backup your old *userdata.inc.php** from the lib/ folder
 
 Now that we have all important data backed up, we can safely remove the old files, and replace them with the new ones.
 
-Download the latest version of Froxlor from http://files.froxlor.org/releases/ 
+Download the latest version of Froxlor from https://files.froxlor.org/releases/ 
 
     rm -rf /var/www/froxlor/*
 
@@ -24,6 +24,9 @@ Download the latest version of Froxlor from http://files.froxlor.org/releases/
 
     # download latest froxlor version
     wget http://files.froxlor.org/releases/froxlor-latest.tar.gz
+
+    # or download specific version
+    # wget http://files.froxlor.org/releases/froxlor-0.x.y.tar.gz
 
     # the content should go in to the folder /var/www/froxlor 
     # note: the archive contains the folder 'froxlor' already!
