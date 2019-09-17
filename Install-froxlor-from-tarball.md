@@ -1,3 +1,7 @@
+## 0. Prerequisites
+
+For a manual installation, you need to have a recent webserver (apache2 or nginx) with PHP and MySQL/MariaDB-server running.
+
 ## 1. Download the tarball
 
 You can download the latest version of Froxlor from http://files.froxlor.org/releases/
