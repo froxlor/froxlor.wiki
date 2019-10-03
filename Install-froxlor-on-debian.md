@@ -2,18 +2,9 @@
 
 In order to install Froxlor on Debian we need to add the repositories first:
 
-    touch /etc/apt/sources.list.d/froxlor.list
-
-Next we will add the sources to _froxlor.list_.
-
-If you're on *Debian Wheezy*:
-`echo 'deb http://debian.froxlor.org wheezy main' > /etc/apt/sources.list.d/froxlor.list`
-
-If you're on *Debian Jessie*:
-`echo 'deb http://debian.froxlor.org jessie main' > /etc/apt/sources.list.d/froxlor.list`
-
-If you're on *Debian Stretch*:
-`echo 'deb http://debian.froxlor.org stretch main' > /etc/apt/sources.list.d/froxlor.list`
+```
+echo "deb http://debian.froxlor.org $(lsb_release -sc) main" > /etc/apt/sources.list.d/froxlor.list
+```
 
 ## 2. Approve key for Froxlor
 
