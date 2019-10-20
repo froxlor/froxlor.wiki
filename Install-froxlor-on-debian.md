@@ -3,7 +3,8 @@
 In order to install Froxlor on Debian we need to add the repositories first:
 
 ```
-echo "deb http://debian.froxlor.org $(lsb_release -sc) main" > /etc/apt/sources.list.d/froxlor.list
+apt-get -y install apt-transport-https lsb-release ca-certificates
+echo "deb https://debian.froxlor.org $(lsb_release -sc) main" > /etc/apt/sources.list.d/froxlor.list
 ```
 
 ## 2. Approve key for Froxlor
