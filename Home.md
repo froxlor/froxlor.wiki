@@ -5,6 +5,7 @@
 | ---- | ------- | ------ |
 | Tarball (tar.gz) | [installation](Install-froxlor-from-tarball) | [update](Updating-Froxlor) |
 | Debian (deb) | [installation](Install-froxlor-on-debian) | `apt-get update && apt-get upgrade` |
+| Ubuntu (deb) | [installation](Install-froxlor-on-ubuntu) | `apt-get update && apt-get upgrade` |
 | Gentoo (ebuild) | [installation](Install-froxlor-on-gentoo) | `emerge --sync && emerge -uDN @world` |
 | Git source (testing only!) | [installation](Install-froxlor-from-git-sources) | `cd /var/www/froxlor; git pull; composer install` |
 
