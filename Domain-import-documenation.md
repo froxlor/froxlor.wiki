@@ -8,11 +8,11 @@ The file structure/layout is based on the API parameters for [_Domains.add_](htt
 
 ## Procedure/UI explanation
 
-The import-domains user-interface is pretty self-explaining. First, *choose the customer* that will get the imported domains assigned. It is not (yet) possible to assign domains to different customers at once.
+_[0.9.x only]_ First, *choose the customer* that will get the imported domains assigned. It is not possible to assign domains to different customers at once. _[in 0.10.x you simply specify the customerid/loginname parameter in the import file]_
 
 The *separator field* specifies the character which is used in the CSV-file to split the fields, usually this is a semicolon or a comma.
 
-If you have headlines in your CSV file or want to specify at what position the import should start, you can use the *offset field* to tell froxlor to start reading the domains at the given position, e.g. set offset to 1 if your first row is not a domain entry but the headlines.
+If you have headlines (besides the required first one) in your CSV file or want to specify at what position the import should start, you can use the *offset field* to tell froxlor to start reading the domains at the given position, e.g. set offset to 2 if your second row is not a domain entry but another headline.
 
 The last part is a simple file-select-dialog. Please chose the desired CSV-file here and press *"Save"*
 
@@ -90,3 +90,4 @@ The following problems will abort the entire import:
 | 18.04.2017 | Michael Kaufmann (d00p) | added fields for upcoming version 0.9.39 |
 | 24.08.2017 | Michael Kaufmann (d00p) | added http2 field for upcoming version 0.9.39 |
 | 03.12.2018 | Michael Kaufmann (d00p) | updated documentation for 0.10.0 API version |
+| 14.10.2020 | Michael Kaufmann (d00p) | updated documentation to be more understandable |
