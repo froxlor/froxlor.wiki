@@ -4,7 +4,7 @@
 The file structure/layout is strongly based on the structure of the table _panel_domains_. We decided to keep the import very basic, so not every option and possiblity you see in the interface for adding domains is available here.
 
 *Since: 0.10.0*
-The file structure/layout is based on the API parameters for [_Domains.add_](https://api.froxlor.org/doc/0.10.0/#v-Domains).
+The file structure/layout is based on the API parameters for [_Domains.add_](https://api.froxlor.org/doc/#v-Domains).
 
 ## Procedure/UI explanation
 
@@ -21,7 +21,7 @@ The last part is a simple file-select-dialog. Please chose the desired CSV-file 
 * Note: The string-fields *must not* be enclosed in quotes!
 * Note: For boolean values, you should use *0* for false and *1* for true
 
-There is no given order for the fields in the file. The first line of the file *must* be the required parameters names from [_Domains.add_](https://api.froxlor.org/doc/0.10.0/#v-Domains) and of course any optional parameter you need.
+There is no given order for the fields in the file. The first line of the file *must* be the required parameters names from [_Domains.add_](https://api.froxlor.org/doc/#v-Domains) and of course any optional parameter you need.
 
 ## File structure version 0.9.x
 
