@@ -18,7 +18,7 @@ Create directory for your overlay:
 
 Now clone our gentoo-ebuild overlay with GIT:
 
-    git clone git://git.froxlor.org/froxlor-gentoo.git /usr/local/overlays/froxlor
+    git clone https://github.com/Froxlor/Gentoo-Ebuild.git /usr/local/overlays/froxlor
 
 And finally, let your system know about your local overlay by adding the following line to your /etc/portage/make.conf
 
