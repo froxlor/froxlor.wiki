@@ -30,10 +30,7 @@ The ebuild for Froxlor introduces some USE-flags to customize your froxlor-insta
 
 | USE-flag | Default value | Description |
 | -------- | ------------- | ----------- |
-|**aps**|Off|Enables the Application Packaging Standard|
-|**autoresponder**|Off|Enables usage of autoresponder|
 |**bind**|Off|Enables support for bind9 nameserver|
-|**domainkey**|Off|Enables domain-key entries in domain-zonefiles using opendkim (requires '+bind')|
 |**dovecot**|Off|Enables usage of dovecot mailserver instead of courier|
 |**fcgid**|Off|Enables FCGID usage for apache2|
 |**ftpquota**|Off|Enables +softquota for proftpd and patches config|
@@ -44,11 +41,10 @@ The ebuild for Froxlor introduces some USE-flags to customize your froxlor-insta
 |**nginx** |Off|Use nginx-webserver instead of apache2 (USE-flag 'fcgid' will be ignored)|
 |**perl**|Off|Enables perl for customers|
 |**ssl**|Off|Enables ssl for the froxlor-vhost and customers|
-|**tickets**|*On*|Enables the froxlor ticket support system|
 
-If you want to use **lighttpd** and **ssl** for example, add the following line to your "`/etc/portage/packages.use`":
+If you want to use **nginx** and **ssl** for example, add the following line to your "`/etc/portage/packages.use`":
 
-    www-apps/froxlor lighttpd ssl
+    www-apps/froxlor nginx ssl
 
 ## 3. Emerge froxlor
 
