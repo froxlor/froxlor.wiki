@@ -44,7 +44,6 @@ The ebuild for Froxlor introduces some USE-flags to customize your froxlor-insta
 |**pureftpd**|Off|Use pureftpd instead of proftpd as ftp-server|
 |**quota**|Off|Install quotatool if you intend to use quota|
 |**ssl**|Off|Enables ssl for the froxlor-vhost and customers|
-|**vsftpd**|Off|Use vsftpd instead of proftpd as ftp-server|
 
 If you want to use **nginx** and **ssl** for example, add the following line to your "`/etc/portage/packages.use`":
 
