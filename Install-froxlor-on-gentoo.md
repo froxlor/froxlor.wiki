@@ -61,7 +61,7 @@ To install froxlor via emerge, just run the following command as root. Emerge wi
 
 To do so, just run:
 
-    emerge --config =dev-db/mysql-5.x.x
+    emerge --config dev-db/mariadb
 
 ## 5. Proceed with installation and configuration
 
